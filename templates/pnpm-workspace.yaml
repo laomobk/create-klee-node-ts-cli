@@ -1,0 +1,4 @@
+# pnpm settings (pnpm >= 11 uses allowBuilds; pnpm 10.16+ also supports it).
+# Allow esbuild (used by tsx) to run its build script.
+allowBuilds:
+  esbuild: true

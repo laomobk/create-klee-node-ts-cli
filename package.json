@@ -1,0 +1,26 @@
+{
+  "name": "create-klee-node-ts-cli",
+  "version": "1.0.0",
+  "description": "Scaffold a Node.js + TypeScript CLI project (tsx + tsconfig from the klee template).",
+  "type": "module",
+  "bin": {
+    "create-klee-node-ts-cli": "bin/index.js"
+  },
+  "files": [
+    "bin",
+    "templates"
+  ],
+  "keywords": [
+    "cli",
+    "scaffold",
+    "scaffolding",
+    "typescript",
+    "node",
+    "tsx",
+    "template"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

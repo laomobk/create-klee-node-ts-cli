@@ -215,7 +215,7 @@ async function main() {
   await mkdir(path.join(targetDir, 'src'), { recursive: true });
 
   await cp(path.join(TEMPLATES_DIR, 'tsconfig.json'), path.join(targetDir, 'tsconfig.json'));
-  await cp(path.join(TEMPLATES_DIR, '.gitignore'), path.join(targetDir, '.gitignore'));
+  await cp(path.join(TEMPLATES_DIR, 'gitignore'), path.join(targetDir, '.gitignore'));
   await cp(path.join(TEMPLATES_DIR, 'pnpm-workspace.yaml'), path.join(targetDir, 'pnpm-workspace.yaml'));
   await cp(path.join(TEMPLATES_DIR, 'src', 'index.ts'), path.join(targetDir, 'src', 'index.ts'));
 

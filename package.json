@@ -2,9 +2,14 @@
   "name": "create-klee-node-ts-cli",
   "version": "1.0.0",
   "description": "Scaffold a Node.js + TypeScript CLI project (tsx + tsconfig from the klee template).",
+  "repository": "https://github.com/laomobk/create-klee-node-ts-cli",
+  "author": "laomobk",
   "type": "module",
   "bin": {
     "create-klee-node-ts-cli": "bin/index.js"
+  },
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org"
   },
   "files": [
     "bin",
